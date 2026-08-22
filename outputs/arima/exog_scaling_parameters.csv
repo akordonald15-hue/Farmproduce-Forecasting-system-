@@ -1,0 +1,11 @@
+target,exog_set,column,mean,std
+onions_price_ngn,calendar,month_sin,0.043395939534883715,0.7098807953689722
+onions_price_ngn,calendar,month_cos,-0.07516397209302325,0.6989538051092455
+onions_price_ngn,calendar,rainy_season_indicator,0.6046511627906976,0.48892548934020097
+onions_price_ngn,calendar,planting_season_indicator,0.2558139534883721,0.4363177450998539
+onions_price_ngn,calendar,harvest_season_indicator,0.4186046511627907,0.49333031245573084
+tomatoes_price_ngn,calendar,month_sin,0.043395939534883715,0.7098807953689722
+tomatoes_price_ngn,calendar,month_cos,-0.07516397209302325,0.6989538051092455
+tomatoes_price_ngn,calendar,rainy_season_indicator,0.6046511627906976,0.48892548934020097
+tomatoes_price_ngn,calendar,planting_season_indicator,0.2558139534883721,0.4363177450998539
+tomatoes_price_ngn,calendar,harvest_season_indicator,0.4186046511627907,0.49333031245573084

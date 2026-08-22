@@ -1,0 +1,30 @@
+                                      SARIMAX Results                                      
+===========================================================================================
+Dep. Variable:                  tomatoes_price_ngn   No. Observations:                   43
+Model:             SARIMAX(1, 0, 1)x(1, 0, [], 12)   Log Likelihood                  26.035
+Date:                             Sat, 22 Aug 2026   AIC                            -32.070
+Time:                                     12:08:41   BIC                            -18.058
+Sample:                                 02-28-2022   HQIC                           -27.588
+                                      - 08-31-2025   Scale                            0.009
+Covariance Type:                      Not computed                                         
+=============================================================================================
+                                coef    std err          z      P>|z|      [0.025      0.975]
+---------------------------------------------------------------------------------------------
+intercept                     0.5681        nan        nan        nan         nan         nan
+month_sin                    -0.0724        nan        nan        nan         nan         nan
+month_cos                    -0.1300        nan        nan        nan         nan         nan
+rainy_season_indicator       -0.0660        nan        nan        nan         nan         nan
+planting_season_indicator    -0.0443        nan        nan        nan         nan         nan
+harvest_season_indicator      0.0608        nan        nan        nan         nan         nan
+ar.L1                         0.8865        nan        nan        nan         nan         nan
+ma.L1                        -1.0041        nan        nan        nan         nan         nan
+ar.S.L12                      0.1189        nan        nan        nan         nan         nan
+===================================================================================
+Ljung-Box (L1) (Q):                   2.03   Jarque-Bera (JB):                 0.48
+Prob(Q):                              0.15   Prob(JB):                         0.78
+Heteroskedasticity (H):               0.32   Skew:                             0.06
+Prob(H) (two-sided):                  0.09   Kurtosis:                         3.61
+===================================================================================
+
+Warnings:
+[1] Covariance matrix not calculated.

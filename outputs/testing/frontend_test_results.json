@@ -1,0 +1,100 @@
+{
+  "generated_at": "2026-07-03T20:24:30.022Z",
+  "frontend_url": "http://127.0.0.1:5173",
+  "results": [
+    {
+      "test_case": "Frontend loads dashboard",
+      "expected": "Dashboard page renders title, summary cards, and comparison table",
+      "actual": "Dashboard title and summary content visible",
+      "status": "Pass",
+      "notes": ""
+    },
+    {
+      "test_case": "Forecast page loads",
+      "expected": "Forecast controls and empty result state are visible",
+      "actual": "Forecast controls visible",
+      "status": "Pass",
+      "notes": ""
+    },
+    {
+      "test_case": "Frontend maize forecast chart and table",
+      "expected": "Forecast result chart appears and table contains at least three forecast rows",
+      "actual": "rows=3, charts=2",
+      "status": "Pass",
+      "notes": "Generated from the React Forecast page using ARIMA."
+    },
+    {
+      "test_case": "Frontend onions forecast chart and table",
+      "expected": "Forecast result chart appears and table contains at least three forecast rows",
+      "actual": "rows=3, charts=2",
+      "status": "Pass",
+      "notes": "Generated from the React Forecast page using ARIMA."
+    },
+    {
+      "test_case": "Frontend tomatoes forecast chart and table",
+      "expected": "Forecast result chart appears and table contains at least three forecast rows",
+      "actual": "rows=3, charts=2",
+      "status": "Pass",
+      "notes": "Generated from the React Forecast page using ARIMA."
+    },
+    {
+      "test_case": "Historical Trends page loads",
+      "expected": "Historical price chart and commodity filter are visible",
+      "actual": "Historical chart checked",
+      "status": "Pass",
+      "notes": ""
+    },
+    {
+      "test_case": "Model Performance page loads",
+      "expected": "ARIMA, LSTM, Informer comparison charts and table are visible",
+      "actual": "Performance view checked",
+      "status": "Pass",
+      "notes": ""
+    },
+    {
+      "test_case": "Prediction History page loads saved forecasts",
+      "expected": "History table shows generated forecasts",
+      "actual": "history rows=15",
+      "status": "Pass",
+      "notes": "Confirms forecasts generated in the UI were saved and retrieved."
+    },
+    {
+      "test_case": "Browser console error check",
+      "expected": "No console errors or uncaught page errors",
+      "actual": "consoleErrors=0, pageErrors=0",
+      "status": "Pass",
+      "notes": ""
+    }
+  ],
+  "forecast_checks": [
+    {
+      "commodity": "maize",
+      "tableRows": 3,
+      "svgCount": 2,
+      "hasPrices": true,
+      "passed": true
+    },
+    {
+      "commodity": "onions",
+      "tableRows": 3,
+      "svgCount": 2,
+      "hasPrices": true,
+      "passed": true
+    },
+    {
+      "commodity": "tomatoes",
+      "tableRows": 3,
+      "svgCount": 2,
+      "hasPrices": true,
+      "passed": true
+    }
+  ],
+  "console_errors": [],
+  "page_errors": [],
+  "screenshots_dir": "C:\\Users\\akord\\OneDrive\\Documents\\Ai project\\screenshots\\chapter4",
+  "summary": {
+    "total": 9,
+    "passed": 9,
+    "failed": 0
+  }
+}

@@ -1,0 +1,23 @@
+                               SARIMAX Results                                
+==============================================================================
+Dep. Variable:        maize_price_ngn   No. Observations:                   43
+Model:               SARIMAX(1, 1, 0)   Log Likelihood                 -28.026
+Date:                Sat, 22 Aug 2026   AIC                             62.052
+Time:                        12:07:54   BIC                             67.193
+Sample:                    02-28-2022   HQIC                            63.924
+                         - 08-31-2025   Scale                            0.230
+Covariance Type:         Not computed                                         
+==============================================================================
+                 coef    std err          z      P>|z|      [0.025      0.975]
+------------------------------------------------------------------------------
+intercept     -0.0390        nan        nan        nan         nan         nan
+ar.L1          0.0065        nan        nan        nan         nan         nan
+===================================================================================
+Ljung-Box (L1) (Q):                   0.00   Jarque-Bera (JB):              1916.20
+Prob(Q):                              1.00   Prob(JB):                         0.00
+Heteroskedasticity (H):               0.01   Skew:                            -5.59
+Prob(H) (two-sided):                  0.00   Kurtosis:                        34.57
+===================================================================================
+
+Warnings:
+[1] Covariance matrix not calculated.

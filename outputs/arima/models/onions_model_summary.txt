@@ -1,0 +1,27 @@
+                               SARIMAX Results                                
+==============================================================================
+Dep. Variable:       onions_price_ngn   No. Observations:                   43
+Model:               SARIMAX(0, 1, 0)   Log Likelihood                  14.740
+Date:                Sat, 22 Aug 2026   AIC                            -15.480
+Time:                        12:08:19   BIC                             -3.485
+Sample:                    02-28-2022   HQIC                           -11.112
+                         - 08-31-2025   Scale                            0.029
+Covariance Type:         Not computed                                         
+=============================================================================================
+                                coef    std err          z      P>|z|      [0.025      0.975]
+---------------------------------------------------------------------------------------------
+intercept                     0.0251        nan        nan        nan         nan         nan
+month_sin                    -0.0655        nan        nan        nan         nan         nan
+month_cos                     0.0921        nan        nan        nan         nan         nan
+rainy_season_indicator       -0.0100        nan        nan        nan         nan         nan
+planting_season_indicator    -0.0222        nan        nan        nan         nan         nan
+harvest_season_indicator      0.0106        nan        nan        nan         nan         nan
+===================================================================================
+Ljung-Box (L1) (Q):                   2.77   Jarque-Bera (JB):                 0.65
+Prob(Q):                              0.10   Prob(JB):                         0.72
+Heteroskedasticity (H):               4.86   Skew:                             0.05
+Prob(H) (two-sided):                  0.01   Kurtosis:                         3.61
+===================================================================================
+
+Warnings:
+[1] Covariance matrix not calculated.

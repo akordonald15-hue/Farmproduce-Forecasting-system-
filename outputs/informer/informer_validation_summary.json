@@ -1,0 +1,9 @@
+{
+  "prediction_rows": 24,
+  "metrics_rows": 4,
+  "missing_predictions": 0,
+  "nonfinite_predictions": 0,
+  "model_saved": true,
+  "plots_saved": 4,
+  "best_config_id": 1
+}

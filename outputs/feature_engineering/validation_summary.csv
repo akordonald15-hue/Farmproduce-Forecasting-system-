@@ -1,0 +1,17 @@
+,value
+arima_rows,51
+arima_cols,106
+lstm_rows,51
+lstm_cols,107
+informer_rows,153
+informer_cols,90
+engineered_date_min,2022-02-15
+engineered_date_max,2026-04-15
+duplicate_dates_arima,0
+duplicate_date_commodity_informer,0
+missing_arima,0
+missing_lstm,0
+missing_informer,0
+nonfinite_arima,0
+nonfinite_lstm,0
+nonfinite_informer,0

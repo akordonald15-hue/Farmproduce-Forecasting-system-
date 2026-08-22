@@ -1,0 +1,94 @@
+<mxfile host="app.diagrams.net">
+  <diagram id="stanley-lms-class" name="Stanley LMS Class Diagram">
+    <mxGraphModel dx="1650" dy="1050" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1500" pageHeight="1000" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        <mxCell id="title" value="Library Management System - Alternative UML Class Diagram" style="text;html=1;strokeColor=none;fillColor=none;fontSize=24;fontStyle=1" vertex="1" parent="1">
+          <mxGeometry x="390" y="20" width="760" height="40" as="geometry"/>
+        </mxCell>
+        <mxCell id="branch" value="&lt;b&gt;LibraryBranch&lt;/b&gt;&lt;hr/&gt;- branchCode: String&lt;br/&gt;- branchName: String&lt;br/&gt;- address: String&lt;br/&gt;- openingHours: String&lt;hr/&gt;+ registerPatron(patron: Patron): void&lt;br/&gt;+ assignLibrarian(librarian: Librarian): void&lt;br/&gt;+ generateBranchReport(): String" style="swimlane;fontStyle=0;childLayout=stackLayout;horizontal=1;startSize=30;html=1;rounded=0;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="60" y="120" width="280" height="185" as="geometry"/>
+        </mxCell>
+        <mxCell id="catalog" value="&lt;b&gt;Catalog&lt;/b&gt;&lt;hr/&gt;- catalogCode: String&lt;br/&gt;- subjectIndex: Map&lt;String, List&lt;Publication&gt;&gt;&lt;br/&gt;- updatedOn: LocalDate&lt;hr/&gt;+ indexPublication(item: Publication): void&lt;br/&gt;+ removePublication(itemId: String): void&lt;br/&gt;+ findByKeyword(keyword: String): List&lt;Publication&gt;" style="swimlane;fontStyle=0;childLayout=stackLayout;horizontal=1;startSize=30;html=1;rounded=0;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="420" y="115" width="310" height="190" as="geometry"/>
+        </mxCell>
+        <mxCell id="publication" value="&lt;b&gt;&lt;i&gt;Publication&lt;/i&gt;&lt;/b&gt;&lt;hr/&gt;# itemId: String&lt;br/&gt;# title: String&lt;br/&gt;# publisher: String&lt;br/&gt;# available: boolean&lt;hr/&gt;+ reserveFor(patron: Patron): HoldRequest&lt;br/&gt;+ markUnavailable(): void&lt;br/&gt;+ markAvailable(): void" style="swimlane;fontStyle=0;childLayout=stackLayout;horizontal=1;startSize=30;html=1;rounded=0;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="810" y="110" width="300" height="195" as="geometry"/>
+        </mxCell>
+        <mxCell id="book" value="&lt;b&gt;Book&lt;/b&gt;&lt;hr/&gt;- isbn: String&lt;br/&gt;- author: String&lt;br/&gt;- edition: int&lt;hr/&gt;+ getCitation(): String&lt;br/&gt;+ reserveBook(): HoldRequest" style="swimlane;fontStyle=0;childLayout=stackLayout;horizontal=1;startSize=30;html=1;rounded=0;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="710" y="405" width="230" height="150" as="geometry"/>
+        </mxCell>
+        <mxCell id="journal" value="&lt;b&gt;Journal&lt;/b&gt;&lt;hr/&gt;- issn: String&lt;br/&gt;- volume: int&lt;br/&gt;- issue: int&lt;hr/&gt;+ getIssueLabel(): String&lt;br/&gt;+ archive(): void" style="swimlane;fontStyle=0;childLayout=stackLayout;horizontal=1;startSize=30;html=1;rounded=0;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="990" y="405" width="230" height="150" as="geometry"/>
+        </mxCell>
+        <mxCell id="account" value="&lt;b&gt;MemberAccount&lt;/b&gt;&lt;hr/&gt;- accountNo: String&lt;br/&gt;- createdAt: LocalDate&lt;br/&gt;- blocked: boolean&lt;br/&gt;- borrowLimit: int&lt;hr/&gt;+ authenticate(pin: String): boolean&lt;br/&gt;+ blockAccount(reason: String): void&lt;br/&gt;+ canBorrow(): boolean" style="swimlane;fontStyle=0;childLayout=stackLayout;horizontal=1;startSize=30;html=1;rounded=0;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="60" y="400" width="285" height="185" as="geometry"/>
+        </mxCell>
+        <mxCell id="patron" value="&lt;b&gt;Patron&lt;/b&gt;&lt;hr/&gt;- patronId: String&lt;br/&gt;- fullName: String&lt;br/&gt;- phone: String&lt;br/&gt;- email: String&lt;hr/&gt;+ requestLoan(item: Publication): Loan&lt;br/&gt;+ placeHold(item: Publication): HoldRequest&lt;br/&gt;+ settlePenalty(penalty: Penalty): void" style="swimlane;fontStyle=0;childLayout=stackLayout;horizontal=1;startSize=30;html=1;rounded=0;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="420" y="400" width="285" height="190" as="geometry"/>
+        </mxCell>
+        <mxCell id="librarian" value="&lt;b&gt;Librarian&lt;/b&gt;&lt;hr/&gt;- employeeNo: String&lt;br/&gt;- fullName: String&lt;br/&gt;- role: String&lt;hr/&gt;+ approveLoan(loan: Loan): void&lt;br/&gt;+ updateCatalog(catalog: Catalog): void&lt;br/&gt;+ reviewPenalty(penalty: Penalty): void" style="swimlane;fontStyle=0;childLayout=stackLayout;horizontal=1;startSize=30;html=1;rounded=0;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="1180" y="120" width="260" height="175" as="geometry"/>
+        </mxCell>
+        <mxCell id="loan" value="&lt;b&gt;Loan&lt;/b&gt;&lt;hr/&gt;- loanNo: String&lt;br/&gt;- issuedDate: LocalDate&lt;br/&gt;- dueDate: LocalDate&lt;br/&gt;- returnedDate: LocalDate&lt;br/&gt;- status: LoanStatus&lt;hr/&gt;+ approve(): void&lt;br/&gt;+ closeLoan(returnedDate: LocalDate): void&lt;br/&gt;+ isOverdue(): boolean" style="swimlane;fontStyle=0;childLayout=stackLayout;horizontal=1;startSize=30;html=1;rounded=0;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="420" y="705" width="295" height="205" as="geometry"/>
+        </mxCell>
+        <mxCell id="loanAction" value="&lt;b&gt;LoanAction&lt;/b&gt;&lt;hr/&gt;- actionId: String&lt;br/&gt;- actionName: String&lt;br/&gt;- actionDate: LocalDateTime&lt;br/&gt;- performedBy: String&lt;hr/&gt;+ recordIssue(): void&lt;br/&gt;+ recordReturn(): void&lt;br/&gt;+ summarize(): String" style="swimlane;fontStyle=0;childLayout=stackLayout;horizontal=1;startSize=30;html=1;rounded=0;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="60" y="710" width="275" height="185" as="geometry"/>
+        </mxCell>
+        <mxCell id="hold" value="&lt;b&gt;HoldRequest&lt;/b&gt;&lt;hr/&gt;- requestNo: String&lt;br/&gt;- requestedAt: LocalDateTime&lt;br/&gt;- expiryDate: LocalDate&lt;br/&gt;- priorityNo: int&lt;hr/&gt;+ activate(): void&lt;br/&gt;+ cancel(): void&lt;br/&gt;+ expire(): void" style="swimlane;fontStyle=0;childLayout=stackLayout;horizontal=1;startSize=30;html=1;rounded=0;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="780" y="705" width="270" height="180" as="geometry"/>
+        </mxCell>
+        <mxCell id="penalty" value="&lt;b&gt;Penalty&lt;/b&gt;&lt;hr/&gt;- penaltyNo: String&lt;br/&gt;- amount: double&lt;br/&gt;- description: String&lt;br/&gt;- paid: boolean&lt;hr/&gt;+ compute(daysLate: int): double&lt;br/&gt;+ pay(): void&lt;br/&gt;+ cancelPenalty(): void" style="swimlane;fontStyle=0;childLayout=stackLayout;horizontal=1;startSize=30;html=1;rounded=0;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="1120" y="705" width="280" height="180" as="geometry"/>
+        </mxCell>
+        <mxCell id="note" value="Model notes: LibraryBranch composes its Catalog and member accounts. Catalog aggregates Publication records. Book and Journal inherit from Publication. A Patron creates Loans and HoldRequests. Loan composes LoanAction records for issue/return events and may generate a Penalty." style="shape=note;whiteSpace=wrap;html=1;backgroundOutline=1;darkOpacity=0.05;" vertex="1" parent="1">
+          <mxGeometry x="1140" y="425" width="300" height="130" as="geometry"/>
+        </mxCell>
+        <mxCell id="branch-catalog" value="1 composes 1" style="startArrow=diamondThin;startFill=1;endArrow=open;html=1;rounded=0;" edge="1" parent="1" source="branch" target="catalog">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="branch-account" value="1 composes 0..*" style="startArrow=diamondThin;startFill=1;endArrow=open;html=1;rounded=0;" edge="1" parent="1" source="branch" target="account">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="catalog-publication" value="aggregates 0..*" style="startArrow=diamondThin;startFill=0;endArrow=open;html=1;rounded=0;" edge="1" parent="1" source="catalog" target="publication">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="book-inherits" value="" style="endArrow=block;endFill=0;html=1;rounded=0;" edge="1" parent="1" source="book" target="publication">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="journal-inherits" value="" style="endArrow=block;endFill=0;html=1;rounded=0;" edge="1" parent="1" source="journal" target="publication">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="patron-account" value="1 uses 1" style="endArrow=open;html=1;rounded=0;" edge="1" parent="1" source="patron" target="account">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="patron-loan" value="borrows through 0..*" style="endArrow=open;html=1;rounded=0;" edge="1" parent="1" source="patron" target="loan">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="loan-publication" value="records 1 borrowed item" style="endArrow=open;html=1;rounded=0;" edge="1" parent="1" source="loan" target="publication">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="loan-action" value="composes 1..*" style="startArrow=diamondThin;startFill=1;endArrow=open;html=1;rounded=0;" edge="1" parent="1" source="loan" target="loanAction">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="patron-hold" value="places 0..*" style="endArrow=open;html=1;rounded=0;" edge="1" parent="1" source="patron" target="hold">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="hold-publication" value="targets 1" style="endArrow=open;html=1;rounded=0;" edge="1" parent="1" source="hold" target="publication">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="loan-penalty" value="0..1 generates" style="startArrow=diamondThin;startFill=1;endArrow=open;html=1;rounded=0;" edge="1" parent="1" source="loan" target="penalty">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="librarian-catalog" value="maintains" style="endArrow=open;html=1;rounded=0;" edge="1" parent="1" source="librarian" target="catalog">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="librarian-loan" value="approves" style="endArrow=open;html=1;rounded=0;" edge="1" parent="1" source="librarian" target="loan">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

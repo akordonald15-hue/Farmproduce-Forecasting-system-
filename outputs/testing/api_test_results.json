@@ -1,0 +1,1747 @@
+{
+  "generated_at": "2026-07-03T19:59:38.670646+00:00",
+  "api_base": "http://127.0.0.1:8000/api",
+  "results": [
+    {
+      "test_case": "Backend health endpoint",
+      "expected": "HTTP 200 with status ok",
+      "actual": "HTTP 200, 81.38 ms",
+      "status": "Pass",
+      "notes": "",
+      "response_body": {
+        "status": "ok",
+        "service": "farm-price-forecast-api"
+      }
+    },
+    {
+      "test_case": "List commodities endpoint",
+      "expected": "HTTP 200 with maize, onions, and tomatoes",
+      "actual": "HTTP 200, 48.85 ms",
+      "status": "Pass",
+      "notes": "Checks available commodity names used by the frontend dropdown.",
+      "response_body": [
+        {
+          "id": 1,
+          "name": "maize",
+          "display_name": "Maize",
+          "unit": "NGN"
+        },
+        {
+          "id": 2,
+          "name": "onions",
+          "display_name": "Onions",
+          "unit": "NGN"
+        },
+        {
+          "id": 3,
+          "name": "tomatoes",
+          "display_name": "Tomatoes",
+          "unit": "NGN"
+        }
+      ]
+    },
+    {
+      "test_case": "Historical prices endpoint",
+      "expected": "HTTP 200 with historical rows for all commodities",
+      "actual": "HTTP 200, 108.0 ms",
+      "status": "Pass",
+      "notes": "",
+      "response_body": [
+        {
+          "date": "2021-01-15",
+          "commodity": "maize",
+          "price": 6739.148571428572
+        },
+        {
+          "date": "2021-01-15",
+          "commodity": "onions",
+          "price": 107.6842105263158
+        },
+        {
+          "date": "2021-01-15",
+          "commodity": "tomatoes",
+          "price": 75.1842105263158
+        },
+        {
+          "date": "2021-02-15",
+          "commodity": "maize",
+          "price": 7308.678181818182
+        },
+        {
+          "date": "2021-02-15",
+          "commodity": "onions",
+          "price": 102.78947368421052
+        },
+        {
+          "date": "2021-02-15",
+          "commodity": "tomatoes",
+          "price": 65.5
+        },
+        {
+          "date": "2021-03-15",
+          "commodity": "maize",
+          "price": 7636.346913580247
+        },
+        {
+          "date": "2021-03-15",
+          "commodity": "onions",
+          "price": 112.89473684210526
+        },
+        {
+          "date": "2021-03-15",
+          "commodity": "tomatoes",
+          "price": 69.57894736842105
+        },
+        {
+          "date": "2021-04-15",
+          "commodity": "maize",
+          "price": 8740.964285714286
+        },
+        {
+          "date": "2021-04-15",
+          "commodity": "onions",
+          "price": 108.75
+        },
+        {
+          "date": "2021-04-15",
+          "commodity": "tomatoes",
+          "price": 70.125
+        },
+        {
+          "date": "2021-05-15",
+          "commodity": "maize",
+          "price": 7849.008518518518
+        },
+        {
+          "date": "2021-05-15",
+          "commodity": "onions",
+          "price": 110.21052631578948
+        },
+        {
+          "date": "2021-05-15",
+          "commodity": "tomatoes",
+          "price": 76.78947368421052
+        },
+        {
+          "date": "2021-06-15",
+          "commodity": "maize",
+          "price": 9221.829746835445
+        },
+        {
+          "date": "2021-06-15",
+          "commodity": "onions",
+          "price": 114.94117647058825
+        },
+        {
+          "date": "2021-06-15",
+          "commodity": "tomatoes",
+          "price": 91.41176470588236
+        },
+        {
+          "date": "2021-07-15",
+          "commodity": "maize",
+          "price": 9908.566329113924
+        },
+        {
+          "date": "2021-07-15",
+          "commodity": "onions",
+          "price": 118.29411764705884
+        },
+        {
+          "date": "2021-07-15",
+          "commodity": "tomatoes",
+          "price": 94.33352941176472
+        },
+        {
+          "date": "2021-08-15",
+          "commodity": "maize",
+          "price": 9598.80658227848
+        },
+        {
+          "date": "2021-08-15",
+          "commodity": "onions",
+          "price": 114.58823529411764
+        },
+        {
+          "date": "2021-08-15",
+          "commodity": "tomatoes",
+          "price": 96.41176470588236
+        },
+        {
+          "date": "2021-09-15",
+          "commodity": "maize",
+          "price": 8451.956753246754
+        },
+        {
+          "date": "2021-09-15",
+          "commodity": "onions",
+          "price": 132.64705882352942
+        },
+        {
+          "date": "2021-09-15",
+          "commodity": "tomatoes",
+          "price": 93.55882352941175
+        },
+        {
+          "date": "2021-10-15",
+          "commodity": "maize",
+          "price": 7443.073896103897
+        },
+        {
+          "date": "2021-10-15",
+          "commodity": "onions",
+          "price": 115.05882352941175
+        },
+        {
+          "date": "2021-10-15",
+          "commodity": "tomatoes",
+          "price": 86.52941176470588
+        },
+        {
+          "date": "2021-11-15",
+          "commodity": "maize",
+          "price": 7359.491025641027
+        },
+        {
+          "date": "2021-11-15",
+          "commodity": "onions",
+          "price": 119.41176470588236
+        },
+        {
+          "date": "2021-11-15",
+          "commodity": "tomatoes",
+          "price": 85.76470588235294
+        },
+        {
+          "date": "2021-12-15",
+          "commodity": "maize",
+          "price": 8167.525063291139
+        },
+        {
+          "date": "2021-12-15",
+          "commodity": "onions",
+          "price": 120.11764705882354
+        },
+        {
+          "date": "2021-12-15",
+          "commodity": "tomatoes",
+          "price": 92.0
+        },
+        {
+          "date": "2022-01-15",
+          "commodity": "maize",
+          "price": 9080.347974683544
+        },
+        {
+          "date": "2022-01-15",
+          "commodity": "onions",
+          "price": 128.88235294117646
+        },
+        {
+          "date": "2022-01-15",
+          "commodity": "tomatoes",
+          "price": 83.11764705882354
+        },
+        {
+          "date": "2022-02-15",
+          "commodity": "maize",
+          "price": 9081.6517721519
+        },
+        {
+          "date": "2022-02-15",
+          "commodity": "onions",
+          "price": 140.2941176470588
+        },
+        {
+          "date": "2022-02-15",
+          "commodity": "tomatoes",
+          "price": 81.58823529411765
+        },
+        {
+          "date": "2022-03-15",
+          "commodity": "maize",
+          "price": 9100.35594936709
+        },
+        {
+          "date": "2022-03-15",
+          "commodity": "onions",
+          "price": 136.58823529411765
+        },
+        {
+          "date": "2022-03-15",
+          "commodity": "tomatoes",
+          "price": 82.3529411764706
+        },
+        {
+          "date": "2022-04-15",
+          "commodity": "maize",
+          "price": 9000.186962025316
+        },
+        {
+          "date": "2022-04-15",
+          "commodity": "onions",
+          "price": 102.76470588235294
+        },
+        {
+          "date": "2022-04-15",
+          "commodity": "tomatoes",
+          "price": 69.6470588235294
+        },
+        {
+          "date": "2022-05-15",
+          "commodity": "maize",
+          "price": 8567.271518987342
+        },
+        {
+          "date": "2022-05-15",
+          "commodity": "onions",
+          "price": 125.29411764705884
+        },
+        {
+          "date": "2022-05-15",
+          "commodity": "tomatoes",
+          "price": 85.11764705882354
+        },
+        {
+          "date": "2022-06-15",
+          "commodity": "maize",
+          "price": 10934.066612903223
+        },
+        {
+          "date": "2022-06-15",
+          "commodity": "onions",
+          "price": 125.29411764705884
+        },
+        {
+          "date": "2022-06-15",
+          "commodity": "tomatoes",
+          "price": 85.11764705882354
+        },
+        {
+          "date": "2022-07-15",
+          "commodity": "maize",
+          "price": 10912.480483870968
+        },
+        {
+          "date": "2022-07-15",
+          "commodity": "onions",
+          "price": 125.29411764705884
+        },
+        {
+          "date": "2022-07-15",
+          "commodity": "tomatoes",
+          "price": 85.11764705882354
+        },
+        {
+          "date": "2022-08-15",
+          "commodity": "maize",
+          "price": 10410.555806451612
+        },
+        {
+          "date": "2022-08-15",
+          "commodity": "onions",
+          "price": 125.29411764705884
+        },
+        {
+          "date": "2022-08-15",
+          "commodity": "tomatoes",
+          "price": 85.11764705882354
+        },
+        {
+          "date": "2022-09-15",
+          "commodity": "maize",
+          "price": 10497.976612903229
+        },
+        {
+          "date": "2022-09-15",
+          "commodity": "onions",
+          "price": 125.29411764705884
+        },
+        {
+          "date": "2022-09-15",
+          "commodity": "tomatoes",
+          "price": 85.11764705882354
+        },
+        {
+          "date": "2022-10-15",
+          "commodity": "maize",
+          "price": 10344.676451612904
+        },
+        {
+          "date": "2022-10-15",
+          "commodity": "onions",
+          "price": 125.29411764705884
+        },
+        {
+          "date": "2022-10-15",
+          "commodity": "tomatoes",
+          "price": 85.11764705882354
+        },
+        {
+          "date": "2022-11-15",
+          "commodity": "maize",
+          "price": 11158.052096774194
+        },
+        {
+          "date": "2022-11-15",
+          "commodity": "onions",
+          "price": 125.29411764705884
+        },
+        {
+          "date": "2022-11-15",
+          "commodity": "tomatoes",
+          "price": 85.11764705882354
+        },
+        {
+          "date": "2022-12-15",
+          "commodity": "maize",
+          "price": 11013.867903225806
+        },
+        {
+          "date": "2022-12-15",
+          "commodity": "onions",
+          "price": 125.29411764705884
+        },
+        {
+          "date": "2022-12-15",
+          "commodity": "tomatoes",
+          "price": 85.11764705882354
+        },
+        {
+          "date": "2023-01-15",
+          "commodity": "maize",
+          "price": 10881.95370967742
+        },
+        {
+          "date": "2023-01-15",
+          "commodity": "onions",
+          "price": 125.29411764705884
+        },
+        {
+          "date": "2023-01-15",
+          "commodity": "tomatoes",
+          "price": 85.11764705882354
+        },
+        {
+          "date": "2023-02-15",
+          "commodity": "maize",
+          "price": 553.0
+        },
+        {
+          "date": "2023-02-15",
+          "commodity": "onions",
+          "price": 129.0625
+        },
+        {
+          "date": "2023-02-15",
+          "commodity": "tomatoes",
+          "price": 75.0625
+        },
+        {
+          "date": "2023-03-15",
+          "commodity": "maize",
+          "price": 563.875
+        },
+        {
+          "date": "2023-03-15",
+          "commodity": "onions",
+          "price": 118.1875
+        },
+        {
+          "date": "2023-03-15",
+          "commodity": "tomatoes",
+          "price": 66.9375
+        },
+        {
+          "date": "2023-04-15",
+          "commodity": "maize",
+          "price": 618.1875
+        },
+        {
+          "date": "2023-04-15",
+          "commodity": "onions",
+          "price": 112.75
+        },
+        {
+          "date": "2023-04-15",
+          "commodity": "tomatoes",
+          "price": 68.625
+        },
+        {
+          "date": "2023-05-15",
+          "commodity": "maize",
+          "price": 655.625
+        },
+        {
+          "date": "2023-05-15",
+          "commodity": "onions",
+          "price": 115.375
+        },
+        {
+          "date": "2023-05-15",
+          "commodity": "tomatoes",
+          "price": 87.5
+        },
+        {
+          "date": "2023-06-15",
+          "commodity": "maize",
+          "price": 846.9692592592592
+        },
+        {
+          "date": "2023-06-15",
+          "commodity": "onions",
+          "price": 135.60833333333332
+        },
+        {
+          "date": "2023-06-15",
+          "commodity": "tomatoes",
+          "price": 125.30208333333331
+        },
+        {
+          "date": "2023-07-15",
+          "commodity": "maize",
+          "price": 1217.5095652173914
+        },
+        {
+          "date": "2023-07-15",
+          "commodity": "onions",
+          "price": 170.6846153846154
+        },
+        {
+          "date": "2023-07-15",
+          "commodity": "tomatoes",
+          "price": 154.12714285714287
+        },
+        {
+          "date": "2023-08-15",
+          "commodity": "maize",
+          "price": 1334.77
+        },
+        {
+          "date": "2023-08-15",
+          "commodity": "onions",
+          "price": 177.1784
+        },
+        {
+          "date": "2023-08-15",
+          "commodity": "tomatoes",
+          "price": 157.92818181818183
+        },
+        {
+          "date": "2023-09-15",
+          "commodity": "maize",
+          "price": 1320.4907999999998
+        },
+        {
+          "date": "2023-09-15",
+          "commodity": "onions",
+          "price": 185.7825
+        },
+        {
+          "date": "2023-09-15",
+          "commodity": "tomatoes",
+          "price": 140.8192
+        },
+        {
+          "date": "2023-10-15",
+          "commodity": "maize",
+          "price": 1239.359642857143
+        },
+        {
+          "date": "2023-10-15",
+          "commodity": "onions",
+          "price": 200.26645161290324
+        },
+        {
+          "date": "2023-10-15",
+          "commodity": "tomatoes",
+          "price": 137.8817857142857
+        },
+        {
+          "date": "2023-11-15",
+          "commodity": "maize",
+          "price": 1231.1544444444444
+        },
+        {
+          "date": "2023-11-15",
+          "commodity": "onions",
+          "price": 230.4038095238095
+        },
+        {
+          "date": "2023-11-15",
+          "commodity": "tomatoes",
+          "price": 148.09823529411764
+        },
+        {
+          "date": "2023-12-15",
+          "commodity": "maize",
+          "price": 1545.18625
+        },
+        {
+          "date": "2023-12-15",
+          "commodity": "onions",
+          "price": 225.95375
+        },
+        {
+          "date": "2023-12-15",
+          "commodity": "tomatoes",
+          "price": 174.54
+        },
+        {
+          "date": "2024-01-15",
+          "commodity": "maize",
+          "price": 2073.683043478261
+        },
+        {
+          "date": "2024-01-15",
+          "commodity": "onions",
+          "price": 314.8012
+        },
+        {
+          "date": "2024-01-15",
+          "commodity": "tomatoes",
+          "price": 163.3775
+        },
+        {
+          "date": "2024-02-15",
+          "commodity": "maize",
+          "price": 1820.457894736842
+        },
+        {
+          "date": "2024-02-15",
+          "commodity": "onions",
+          "price": 209.9225
+        },
+        {
+          "date": "2024-02-15",
+          "commodity": "tomatoes",
+          "price": 146.8555
+        },
+        {
+          "date": "2024-03-15",
+          "commodity": "maize",
+          "price": 2028.8644444444444
+        },
+        {
+          "date": "2024-03-15",
+          "commodity": "onions",
+          "price": 217.9621052631579
+        },
+        {
+          "date": "2024-03-15",
+          "commodity": "tomatoes",
+          "price": 155.85315789473685
+        },
+        {
+          "date": "2024-04-15",
+          "commodity": "maize",
+          "price": 1742.467
+        },
+        {
+          "date": "2024-04-15",
+          "commodity": "onions",
+          "price": 255.7290909090909
+        },
+        {
+          "date": "2024-04-15",
+          "commodity": "tomatoes",
+          "price": 179.87444444444444
+        },
+        {
+          "date": "2024-05-15",
+          "commodity": "maize",
+          "price": 2104.470555555556
+        },
+        {
+          "date": "2024-05-15",
+          "commodity": "onions",
+          "price": 241.81526315789472
+        },
+        {
+          "date": "2024-05-15",
+          "commodity": "tomatoes",
+          "price": 230.42866666666663
+        },
+        {
+          "date": "2024-06-15",
+          "commodity": "maize",
+          "price": 2402.0283333333336
+        },
+        {
+          "date": "2024-06-15",
+          "commodity": "onions",
+          "price": 286.9995
+        },
+        {
+          "date": "2024-06-15",
+          "commodity": "tomatoes",
+          "price": 338.045625
+        },
+        {
+          "date": "2024-07-15",
+          "commodity": "maize",
+          "price": 2675.066
+        },
+        {
+          "date": "2024-07-15",
+          "commodity": "onions",
+          "price": 343.87
+        },
+        {
+          "date": "2024-07-15",
+          "commodity": "tomatoes",
+          "price": 313.224
+        },
+        {
+          "date": "2024-08-15",
+          "commodity": "maize",
+          "price": 2745.051
+        },
+        {
+          "date": "2024-08-15",
+          "commodity": "onions",
+          "price": 243.916
+        },
+        {
+          "date": "2024-08-15",
+          "commodity": "tomatoes",
+          "price": 217.23200000000003
+        },
+        {
+          "date": "2024-09-15",
+          "commodity": "maize",
+          "price": 2868.7287096774194
+        },
+        {
+          "date": "2024-09-15",
+          "commodity": "onions",
+          "price": 373.255625
+        },
+        {
+          "date": "2024-09-15",
+          "commodity": "tomatoes",
+          "price": 227.714
+        },
+        {
+          "date": "2024-10-15",
+          "commodity": "maize",
+          "price": 2579.6684375
+        },
+        {
+          "date": "2024-10-15",
+          "commodity": "onions",
+          "price": 590.8812121212122
+        },
+        {
+          "date": "2024-10-15",
+          "commodity": "tomatoes",
+          "price": 213.66225806451607
+        },
+        {
+          "date": "2024-11-15",
+          "commodity": "maize",
+          "price": 2494.1028
+        },
+        {
+          "date": "2024-11-15",
+          "commodity": "onions",
+          "price": 562.2024
+        },
+        {
+          "date": "2024-11-15",
+          "commodity": "tomatoes",
+          "price": 237.17565217391305
+        },
+        {
+          "date": "2024-12-15",
+          "commodity": "maize",
+          "price": 2583.727586206897
+        },
+        {
+          "date": "2024-12-15",
+          "commodity": "onions",
+          "price": 518.113870967742
+        },
+        {
+          "date": "2024-12-15",
+          "commodity": "tomatoes",
+          "price": 267.3134482758621
+        },
+        {
+          "date": "2025-01-15",
+          "commodity": "maize",
+          "price": 2497.781290322581
+        },
+        {
+          "date": "2025-01-15",
+          "commodity": "onions",
+          "price": 533.839393939394
+        },
+        {
+          "date": "2025-01-15",
+          "commodity": "tomatoes",
+          "price": 229.2409090909091
+        },
+        {
+          "date": "2025-02-15",
+          "commodity": "maize",
+          "price": 2334.593
+        },
+        {
+          "date": "2025-02-15",
+          "commodity": "onions",
+          "price": 422.2848
+        },
+        {
+          "date": "2025-02-15",
+          "commodity": "tomatoes",
+          "price": 212.9532
+        },
+        {
+          "date": "2025-03-15",
+          "commodity": "maize",
+          "price": 2365.657058823529
+        },
+        {
+          "date": "2025-03-15",
+          "commodity": "onions",
+          "price": 308.1841176470588
+        },
+        {
+          "date": "2025-03-15",
+          "commodity": "tomatoes",
+          "price": 212.9829411764706
+        },
+        {
+          "date": "2025-04-15",
+          "commodity": "maize",
+          "price": 2460.995
+        },
+        {
+          "date": "2025-04-15",
+          "commodity": "onions",
+          "price": 275.3609523809524
+        },
+        {
+          "date": "2025-04-15",
+          "commodity": "tomatoes",
+          "price": 218.69476190476192
+        },
+        {
+          "date": "2025-05-15",
+          "commodity": "maize",
+          "price": 2111.9313793103447
+        },
+        {
+          "date": "2025-05-15",
+          "commodity": "onions",
+          "price": 357.64838709677423
+        },
+        {
+          "date": "2025-05-15",
+          "commodity": "tomatoes",
+          "price": 280.0890322580645
+        },
+        {
+          "date": "2025-06-15",
+          "commodity": "maize",
+          "price": 2111.5365384615384
+        },
+        {
+          "date": "2025-06-15",
+          "commodity": "onions",
+          "price": 406.2755555555556
+        },
+        {
+          "date": "2025-06-15",
+          "commodity": "tomatoes",
+          "price": 321.1937037037037
+        },
+        {
+          "date": "2025-07-15",
+          "commodity": "maize",
+          "price": 1989.108333333333
+        },
+        {
+          "date": "2025-07-15",
+          "commodity": "onions",
+          "price": 484.45
+        },
+        {
+          "date": "2025-07-15",
+          "commodity": "tomatoes",
+          "price": 389.8892857142857
+        },
+        {
+          "date": "2025-08-15",
+          "commodity": "maize",
+          "price": 1823.68
+        },
+        {
+          "date": "2025-08-15",
+          "commodity": "onions",
+          "price": 448.2820833333333
+        },
+        {
+          "date": "2025-08-15",
+          "commodity": "tomatoes",
+          "price": 314.4245
+        },
+        {
+          "date": "2025-09-15",
+          "commodity": "maize",
+          "price": 1647.326551724138
+        },
+        {
+          "date": "2025-09-15",
+          "commodity": "onions",
+          "price": 365.7578787878788
+        },
+        {
+          "date": "2025-09-15",
+          "commodity": "tomatoes",
+          "price": 274.2506666666667
+        },
+        {
+          "date": "2025-10-15",
+          "commodity": "maize",
+          "price": 1557.856
+        },
+        {
+          "date": "2025-10-15",
+          "commodity": "onions",
+          "price": 349.71675675675675
+        },
+        {
+          "date": "2025-10-15",
+          "commodity": "tomatoes",
+          "price": 249.332
+        },
+        {
+          "date": "2025-11-15",
+          "commodity": "maize",
+          "price": 1514.2297297297298
+        },
+        {
+          "date": "2025-11-15",
+          "commodity": "onions",
+          "price": 340.1684210526316
+        },
+        {
+          "date": "2025-11-15",
+          "commodity": "tomatoes",
+          "price": 242.2968571428572
+        },
+        {
+          "date": "2025-12-15",
+          "commodity": "maize",
+          "price": 1602.6875757575758
+        },
+        {
+          "date": "2025-12-15",
+          "commodity": "onions",
+          "price": 350.9973529411765
+        },
+        {
+          "date": "2025-12-15",
+          "commodity": "tomatoes",
+          "price": 235.93
+        },
+        {
+          "date": "2026-01-15",
+          "commodity": "maize",
+          "price": 1486.5993548387098
+        },
+        {
+          "date": "2026-01-15",
+          "commodity": "onions",
+          "price": 282.169696969697
+        },
+        {
+          "date": "2026-01-15",
+          "commodity": "tomatoes",
+          "price": 188.3903125
+        },
+        {
+          "date": "2026-02-15",
+          "commodity": "maize",
+          "price": 1487.1474999999998
+        },
+        {
+          "date": "2026-02-15",
+          "commodity": "onions",
+          "price": 276.12607142857144
+        },
+        {
+          "date": "2026-02-15",
+          "commodity": "tomatoes",
+          "price": 189.20142857142852
+        },
+        {
+          "date": "2026-03-15",
+          "commodity": "maize",
+          "price": 1502.1788888888889
+        },
+        {
+          "date": "2026-03-15",
+          "commodity": "onions",
+          "price": 296.48555555555555
+        },
+        {
+          "date": "2026-03-15",
+          "commodity": "tomatoes",
+          "price": 199.5188888888889
+        },
+        {
+          "date": "2026-04-15",
+          "commodity": "maize",
+          "price": 1608.3461538461538
+        },
+        {
+          "date": "2026-04-15",
+          "commodity": "onions",
+          "price": 309.13461538461536
+        },
+        {
+          "date": "2026-04-15",
+          "commodity": "tomatoes",
+          "price": 179.6153846153846
+        }
+      ]
+    },
+    {
+      "test_case": "Model metrics endpoint",
+      "expected": "HTTP 200 with saved ARIMA, LSTM, and Informer metrics",
+      "actual": "HTTP 200, 37.36 ms",
+      "status": "Pass",
+      "notes": "",
+      "response_body": [
+        {
+          "model_name": "ARIMA",
+          "commodity": "maize",
+          "mae": 104.4166879580687,
+          "rmse": 128.93557472854883,
+          "mape": 6.658604767521458,
+          "training_time_seconds": 528.6,
+          "inference_time_ms": 107.70454999922852
+        },
+        {
+          "model_name": "ARIMA",
+          "commodity": "onions",
+          "mae": 186.33645644196727,
+          "rmse": 193.82413803702147,
+          "mape": 59.397521026609226,
+          "training_time_seconds": 528.6,
+          "inference_time_ms": 107.70454999922852
+        },
+        {
+          "model_name": "ARIMA",
+          "commodity": "overall_macro",
+          "mae": 110.62116685771832,
+          "rmse": 137.13960571082447,
+          "mape": 28.838152215024436,
+          "training_time_seconds": 528.6,
+          "inference_time_ms": 107.70454999922852
+        },
+        {
+          "model_name": "ARIMA",
+          "commodity": "tomatoes",
+          "mae": 41.110356173118994,
+          "rmse": 47.21901573715436,
+          "mape": 20.45833085094261,
+          "training_time_seconds": 528.6,
+          "inference_time_ms": 107.70454999922852
+        },
+        {
+          "model_name": "Informer",
+          "commodity": "maize",
+          "mae": 1283.202515591115,
+          "rmse": 1438.3956962605705,
+          "mape": 83.16231210647196,
+          "training_time_seconds": 162.9,
+          "inference_time_ms": 116.09906000085176
+        },
+        {
+          "model_name": "Informer",
+          "commodity": "onions",
+          "mae": 118.18059016978708,
+          "rmse": 136.78318102991454,
+          "mape": 36.85578034535323,
+          "training_time_seconds": 162.9,
+          "inference_time_ms": 116.09906000085176
+        },
+        {
+          "model_name": "Informer",
+          "commodity": "overall_macro",
+          "mae": 480.0641422957535,
+          "rmse": 834.5722728684294,
+          "mape": 46.22924460810962,
+          "training_time_seconds": 162.9,
+          "inference_time_ms": 116.09906000085176
+        },
+        {
+          "model_name": "Informer",
+          "commodity": "tomatoes",
+          "mae": 38.809321126358455,
+          "rmse": 42.904758346069606,
+          "mape": 18.66964137250368,
+          "training_time_seconds": 162.9,
+          "inference_time_ms": 116.09906000085176
+        },
+        {
+          "model_name": "LSTM",
+          "commodity": "maize",
+          "mae": 705.2606610784314,
+          "rmse": 857.387621965212,
+          "mape": 45.80787714034061,
+          "training_time_seconds": 282.6,
+          "inference_time_ms": 21.14511800027685
+        },
+        {
+          "model_name": "LSTM",
+          "commodity": "onions",
+          "mae": 172.534053180148,
+          "rmse": 176.50115513776703,
+          "mape": 54.74439169825472,
+          "training_time_seconds": 282.6,
+          "inference_time_ms": 21.14511800027685
+        },
+        {
+          "model_name": "LSTM",
+          "commodity": "overall_macro",
+          "mae": 300.07371773105143,
+          "rmse": 505.6195461015892,
+          "mape": 37.15032147326544,
+          "training_time_seconds": 282.6,
+          "inference_time_ms": 21.14511800027685
+        },
+        {
+          "model_name": "LSTM",
+          "commodity": "tomatoes",
+          "mae": 22.426438934574875,
+          "rmse": 26.214197218370792,
+          "mape": 10.898695581201,
+          "training_time_seconds": 282.6,
+          "inference_time_ms": 21.14511800027685
+        }
+      ]
+    },
+    {
+      "test_case": "Model comparison endpoint",
+      "expected": "HTTP 200 with metrics, winners, and timing arrays",
+      "actual": "HTTP 200, 153.17 ms",
+      "status": "Pass",
+      "notes": "",
+      "response_body": {
+        "metrics": [
+          {
+            "model": "ARIMA",
+            "commodity": "maize",
+            "MAE": 104.4167,
+            "RMSE": 128.9356,
+            "MAPE": 6.6586
+          },
+          {
+            "model": "ARIMA",
+            "commodity": "onions",
+            "MAE": 186.3365,
+            "RMSE": 193.8241,
+            "MAPE": 59.3975
+          },
+          {
+            "model": "ARIMA",
+            "commodity": "tomatoes",
+            "MAE": 41.1104,
+            "RMSE": 47.219,
+            "MAPE": 20.4583
+          },
+          {
+            "model": "LSTM",
+            "commodity": "maize",
+            "MAE": 705.2607,
+            "RMSE": 857.3876,
+            "MAPE": 45.8079
+          },
+          {
+            "model": "LSTM",
+            "commodity": "onions",
+            "MAE": 172.5341,
+            "RMSE": 176.5012,
+            "MAPE": 54.7444
+          },
+          {
+            "model": "LSTM",
+            "commodity": "tomatoes",
+            "MAE": 22.4264,
+            "RMSE": 26.2142,
+            "MAPE": 10.8987
+          },
+          {
+            "model": "Informer",
+            "commodity": "maize",
+            "MAE": 1283.2025,
+            "RMSE": 1438.3957,
+            "MAPE": 83.1623
+          },
+          {
+            "model": "Informer",
+            "commodity": "onions",
+            "MAE": 118.1806,
+            "RMSE": 136.7832,
+            "MAPE": 36.8558
+          },
+          {
+            "model": "Informer",
+            "commodity": "tomatoes",
+            "MAE": 38.8093,
+            "RMSE": 42.9048,
+            "MAPE": 18.6696
+          },
+          {
+            "model": "ARIMA",
+            "commodity": "overall_macro",
+            "MAE": 110.6212,
+            "RMSE": 137.1396,
+            "MAPE": 28.8382
+          },
+          {
+            "model": "LSTM",
+            "commodity": "overall_macro",
+            "MAE": 300.0737,
+            "RMSE": 505.6195,
+            "MAPE": 37.1503
+          },
+          {
+            "model": "Informer",
+            "commodity": "overall_macro",
+            "MAE": 480.0641,
+            "RMSE": 834.5723,
+            "MAPE": 46.2292
+          }
+        ],
+        "winners": [
+          {
+            "commodity": "maize",
+            "metric": "MAE",
+            "best_model": "ARIMA",
+            "best_value": 104.4167
+          },
+          {
+            "commodity": "maize",
+            "metric": "RMSE",
+            "best_model": "ARIMA",
+            "best_value": 128.9356
+          },
+          {
+            "commodity": "maize",
+            "metric": "MAPE",
+            "best_model": "ARIMA",
+            "best_value": 6.6586
+          },
+          {
+            "commodity": "onions",
+            "metric": "MAE",
+            "best_model": "Informer",
+            "best_value": 118.1806
+          },
+          {
+            "commodity": "onions",
+            "metric": "RMSE",
+            "best_model": "Informer",
+            "best_value": 136.7832
+          },
+          {
+            "commodity": "onions",
+            "metric": "MAPE",
+            "best_model": "Informer",
+            "best_value": 36.8558
+          },
+          {
+            "commodity": "tomatoes",
+            "metric": "MAE",
+            "best_model": "LSTM",
+            "best_value": 22.4264
+          },
+          {
+            "commodity": "tomatoes",
+            "metric": "RMSE",
+            "best_model": "LSTM",
+            "best_value": 26.2142
+          },
+          {
+            "commodity": "tomatoes",
+            "metric": "MAPE",
+            "best_model": "LSTM",
+            "best_value": 10.8987
+          },
+          {
+            "commodity": "overall_macro",
+            "metric": "MAE",
+            "best_model": "ARIMA",
+            "best_value": 110.6212
+          },
+          {
+            "commodity": "overall_macro",
+            "metric": "RMSE",
+            "best_model": "ARIMA",
+            "best_value": 137.1396
+          },
+          {
+            "commodity": "overall_macro",
+            "metric": "MAPE",
+            "best_model": "ARIMA",
+            "best_value": 28.8382
+          }
+        ],
+        "timing": [
+          {
+            "model": "ARIMA",
+            "training_time_seconds": 528.6,
+            "inference_time_ms_per_test_batch": 107.7045,
+            "inference_time_std_ms": 21.3488,
+            "inference_repeats": 30
+          },
+          {
+            "model": "LSTM",
+            "training_time_seconds": 282.6,
+            "inference_time_ms_per_test_batch": 21.1451,
+            "inference_time_std_ms": 11.5303,
+            "inference_repeats": 100
+          },
+          {
+            "model": "Informer",
+            "training_time_seconds": 162.9,
+            "inference_time_ms_per_test_batch": 116.0991,
+            "inference_time_std_ms": 91.9977,
+            "inference_repeats": 30
+          }
+        ],
+        "recommendation": "ARIMA/SARIMA is recommended as the default deployment model."
+      }
+    },
+    {
+      "test_case": "Prediction history endpoint before forecast run",
+      "expected": "HTTP 200 with prediction history array",
+      "actual": "HTTP 200, 130.29 ms",
+      "status": "Pass",
+      "notes": "",
+      "response_body": [
+        {
+          "id": 3,
+          "created_at": "2026-07-03T18:59:15.160496Z",
+          "commodity": "onions",
+          "model_used": "ARIMA",
+          "horizon": 6,
+          "forecast_dates": [
+            "2026-05-15",
+            "2026-06-15",
+            "2026-07-15",
+            "2026-08-15",
+            "2026-09-15",
+            "2026-10-15"
+          ],
+          "predicted_prices": [
+            377.98,
+            407.43,
+            445.32,
+            495.67,
+            511.29,
+            582.01
+          ],
+          "mae": 186.33645644196727,
+          "rmse": 193.82413803702147,
+          "mape": 59.397521026609226
+        },
+        {
+          "id": 2,
+          "created_at": "2026-07-03T18:58:48.594579Z",
+          "commodity": "onions",
+          "model_used": "ARIMA",
+          "horizon": 6,
+          "forecast_dates": [
+            "2026-05-15",
+            "2026-06-15",
+            "2026-07-15",
+            "2026-08-15",
+            "2026-09-15",
+            "2026-10-15"
+          ],
+          "predicted_prices": [
+            377.98,
+            407.43,
+            445.32,
+            495.67,
+            511.29,
+            582.01
+          ],
+          "mae": 186.33645644196727,
+          "rmse": 193.82413803702147,
+          "mape": 59.397521026609226
+        },
+        {
+          "id": 1,
+          "created_at": "2026-07-03T18:44:52.879783Z",
+          "commodity": "maize",
+          "model_used": "ARIMA",
+          "horizon": 3,
+          "forecast_dates": [
+            "2026-05-15",
+            "2026-06-15",
+            "2026-07-15"
+          ],
+          "predicted_prices": [
+            1753.0,
+            1685.57,
+            1620.74
+          ],
+          "mae": 104.4166879580687,
+          "rmse": 128.93557472854883,
+          "mape": 6.658604767521458
+        }
+      ]
+    },
+    {
+      "test_case": "Generate maize forecast",
+      "expected": "HTTP 201 with 3 forecast dates and 3 predicted prices",
+      "actual": "HTTP 201, 687.52 ms",
+      "status": "Pass",
+      "notes": "",
+      "response_body": {
+        "id": 4,
+        "commodity": "maize",
+        "model_used": "ARIMA",
+        "horizon": 3,
+        "generated_at": "2026-07-03T19:59:36.381533Z",
+        "forecast_dates": [
+          "2026-05-15",
+          "2026-06-15",
+          "2026-07-15"
+        ],
+        "predicted_prices": [
+          1753.0,
+          1685.57,
+          1620.74
+        ],
+        "mae": 104.4166879580687,
+        "rmse": 128.93557472854883,
+        "mape": 6.658604767521458
+      }
+    },
+    {
+      "test_case": "Generate onions forecast",
+      "expected": "HTTP 201 with 3 forecast dates and 3 predicted prices",
+      "actual": "HTTP 201, 825.27 ms",
+      "status": "Pass",
+      "notes": "",
+      "response_body": {
+        "id": 5,
+        "commodity": "onions",
+        "model_used": "ARIMA",
+        "horizon": 3,
+        "generated_at": "2026-07-03T19:59:37.189552Z",
+        "forecast_dates": [
+          "2026-05-15",
+          "2026-06-15",
+          "2026-07-15"
+        ],
+        "predicted_prices": [
+          377.98,
+          407.43,
+          445.32
+        ],
+        "mae": 186.33645644196727,
+        "rmse": 193.82413803702147,
+        "mape": 59.397521026609226
+      }
+    },
+    {
+      "test_case": "Generate tomatoes forecast",
+      "expected": "HTTP 201 with 3 forecast dates and 3 predicted prices",
+      "actual": "HTTP 201, 778.69 ms",
+      "status": "Pass",
+      "notes": "",
+      "response_body": {
+        "id": 6,
+        "commodity": "tomatoes",
+        "model_used": "ARIMA",
+        "horizon": 3,
+        "generated_at": "2026-07-03T19:59:37.917595Z",
+        "forecast_dates": [
+          "2026-05-15",
+          "2026-06-15",
+          "2026-07-15"
+        ],
+        "predicted_prices": [
+          286.8,
+          346.31,
+          359.55
+        ],
+        "mae": 41.110356173118994,
+        "rmse": 47.21901573715436,
+        "mape": 20.45833085094261
+      }
+    },
+    {
+      "test_case": "Prediction history endpoint after forecast run",
+      "expected": "HTTP 200 with at least three new forecast records",
+      "actual": "HTTP 200, 58.79 ms",
+      "status": "Pass",
+      "notes": "History count before: 3.",
+      "response_body": [
+        {
+          "id": 6,
+          "created_at": "2026-07-03T19:59:38.190685Z",
+          "commodity": "tomatoes",
+          "model_used": "ARIMA",
+          "horizon": 3,
+          "forecast_dates": [
+            "2026-05-15",
+            "2026-06-15",
+            "2026-07-15"
+          ],
+          "predicted_prices": [
+            286.8,
+            346.31,
+            359.55
+          ],
+          "mae": 41.110356173118994,
+          "rmse": 47.21901573715436,
+          "mape": 20.45833085094261
+        },
+        {
+          "id": 5,
+          "created_at": "2026-07-03T19:59:37.371096Z",
+          "commodity": "onions",
+          "model_used": "ARIMA",
+          "horizon": 3,
+          "forecast_dates": [
+            "2026-05-15",
+            "2026-06-15",
+            "2026-07-15"
+          ],
+          "predicted_prices": [
+            377.98,
+            407.43,
+            445.32
+          ],
+          "mae": 186.33645644196727,
+          "rmse": 193.82413803702147,
+          "mape": 59.397521026609226
+        },
+        {
+          "id": 4,
+          "created_at": "2026-07-03T19:59:36.560715Z",
+          "commodity": "maize",
+          "model_used": "ARIMA",
+          "horizon": 3,
+          "forecast_dates": [
+            "2026-05-15",
+            "2026-06-15",
+            "2026-07-15"
+          ],
+          "predicted_prices": [
+            1753.0,
+            1685.57,
+            1620.74
+          ],
+          "mae": 104.4166879580687,
+          "rmse": 128.93557472854883,
+          "mape": 6.658604767521458
+        },
+        {
+          "id": 3,
+          "created_at": "2026-07-03T18:59:15.160496Z",
+          "commodity": "onions",
+          "model_used": "ARIMA",
+          "horizon": 6,
+          "forecast_dates": [
+            "2026-05-15",
+            "2026-06-15",
+            "2026-07-15",
+            "2026-08-15",
+            "2026-09-15",
+            "2026-10-15"
+          ],
+          "predicted_prices": [
+            377.98,
+            407.43,
+            445.32,
+            495.67,
+            511.29,
+            582.01
+          ],
+          "mae": 186.33645644196727,
+          "rmse": 193.82413803702147,
+          "mape": 59.397521026609226
+        },
+        {
+          "id": 2,
+          "created_at": "2026-07-03T18:58:48.594579Z",
+          "commodity": "onions",
+          "model_used": "ARIMA",
+          "horizon": 6,
+          "forecast_dates": [
+            "2026-05-15",
+            "2026-06-15",
+            "2026-07-15",
+            "2026-08-15",
+            "2026-09-15",
+            "2026-10-15"
+          ],
+          "predicted_prices": [
+            377.98,
+            407.43,
+            445.32,
+            495.67,
+            511.29,
+            582.01
+          ],
+          "mae": 186.33645644196727,
+          "rmse": 193.82413803702147,
+          "mape": 59.397521026609226
+        },
+        {
+          "id": 1,
+          "created_at": "2026-07-03T18:44:52.879783Z",
+          "commodity": "maize",
+          "model_used": "ARIMA",
+          "horizon": 3,
+          "forecast_dates": [
+            "2026-05-15",
+            "2026-06-15",
+            "2026-07-15"
+          ],
+          "predicted_prices": [
+            1753.0,
+            1685.57,
+            1620.74
+          ],
+          "mae": 104.4166879580687,
+          "rmse": 128.93557472854883,
+          "mape": 6.658604767521458
+        }
+      ]
+    },
+    {
+      "test_case": "Invalid commodity rejected",
+      "expected": "HTTP 400 validation error",
+      "actual": "HTTP 400, 100.02 ms",
+      "status": "Pass",
+      "notes": "Invalid inputs should fail before model execution.",
+      "response_body": {
+        "commodity": [
+          "\"cassava\" is not a valid choice."
+        ]
+      }
+    },
+    {
+      "test_case": "Empty forecast horizon rejected",
+      "expected": "HTTP 400 validation error",
+      "actual": "HTTP 400, 67.89 ms",
+      "status": "Pass",
+      "notes": "Invalid inputs should fail before model execution.",
+      "response_body": {
+        "horizon": [
+          "A valid integer is required."
+        ]
+      }
+    },
+    {
+      "test_case": "Negative forecast horizon rejected",
+      "expected": "HTTP 400 validation error",
+      "actual": "HTTP 400, 45.7 ms",
+      "status": "Pass",
+      "notes": "Invalid inputs should fail before model execution.",
+      "response_body": {
+        "horizon": [
+          "Ensure this value is greater than or equal to 1."
+        ]
+      }
+    },
+    {
+      "test_case": "Unsupported model rejected",
+      "expected": "HTTP 400 validation error",
+      "actual": "HTTP 400, 28.79 ms",
+      "status": "Pass",
+      "notes": "Invalid inputs should fail before model execution.",
+      "response_body": {
+        "model": [
+          "\"XGBoost\" is not a valid choice."
+        ]
+      }
+    }
+  ],
+  "summary": {
+    "total": 14,
+    "passed": 14,
+    "failed": 0,
+    "history_count_before": 3,
+    "history_count_after": 6,
+    "forecast_outputs": {
+      "maize": {
+        "id": 4,
+        "commodity": "maize",
+        "model_used": "ARIMA",
+        "horizon": 3,
+        "generated_at": "2026-07-03T19:59:36.381533Z",
+        "forecast_dates": [
+          "2026-05-15",
+          "2026-06-15",
+          "2026-07-15"
+        ],
+        "predicted_prices": [
+          1753.0,
+          1685.57,
+          1620.74
+        ],
+        "mae": 104.4166879580687,
+        "rmse": 128.93557472854883,
+        "mape": 6.658604767521458
+      },
+      "onions": {
+        "id": 5,
+        "commodity": "onions",
+        "model_used": "ARIMA",
+        "horizon": 3,
+        "generated_at": "2026-07-03T19:59:37.189552Z",
+        "forecast_dates": [
+          "2026-05-15",
+          "2026-06-15",
+          "2026-07-15"
+        ],
+        "predicted_prices": [
+          377.98,
+          407.43,
+          445.32
+        ],
+        "mae": 186.33645644196727,
+        "rmse": 193.82413803702147,
+        "mape": 59.397521026609226
+      },
+      "tomatoes": {
+        "id": 6,
+        "commodity": "tomatoes",
+        "model_used": "ARIMA",
+        "horizon": 3,
+        "generated_at": "2026-07-03T19:59:37.917595Z",
+        "forecast_dates": [
+          "2026-05-15",
+          "2026-06-15",
+          "2026-07-15"
+        ],
+        "predicted_prices": [
+          286.8,
+          346.31,
+          359.55
+        ],
+        "mae": 41.110356173118994,
+        "rmse": 47.21901573715436,
+        "mape": 20.45833085094261
+      }
+    },
+    "commodity_count": 3,
+    "historical_row_count": 192,
+    "model_metric_count": 12,
+    "comparison_metric_count": 12
+  }
+}

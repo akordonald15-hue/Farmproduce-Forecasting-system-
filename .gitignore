@@ -1,0 +1,13 @@
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+frontend/node_modules/
+frontend/.vite/
+
+*.log
+*.sqlite3-journal
+
+.env
+.env.*

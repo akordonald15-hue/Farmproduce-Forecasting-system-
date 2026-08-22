@@ -1,0 +1,100 @@
+<mxfile host="app.diagrams.net">
+  <diagram id="stanley-lms-component" name="Stanley LMS Component Diagram">
+    <mxGraphModel dx="1450" dy="900" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1250" pageHeight="820" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        <mxCell id="title" value="Library Management System - Alternative Component Diagram" style="text;html=1;strokeColor=none;fillColor=none;fontSize=23;fontStyle=1" vertex="1" parent="1">
+          <mxGeometry x="270" y="20" width="750" height="40" as="geometry"/>
+        </mxCell>
+        <mxCell id="portal" value="&lt;b&gt;&lt;&lt;component&gt;&gt;&lt;br/&gt;Member and Staff Portal&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;Entry point for borrowing, returning, searching, account checks, and staff maintenance tasks." style="shape=component;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="70" y="125" width="250" height="135" as="geometry"/>
+        </mxCell>
+        <mxCell id="identity" value="&lt;b&gt;&lt;&lt;component&gt;&gt;&lt;br/&gt;User Management&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;Authenticates patrons and librarians, manages accounts, roles, and borrowing permissions." style="shape=component;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="440" y="100" width="260" height="135" as="geometry"/>
+        </mxCell>
+        <mxCell id="catalog" value="&lt;b&gt;&lt;&lt;component&gt;&gt;&lt;br/&gt;Book Management&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;Maintains publication records, availability, catalog indexing, and hold eligibility." style="shape=component;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="440" y="310" width="260" height="140" as="geometry"/>
+        </mxCell>
+        <mxCell id="loan" value="&lt;b&gt;&lt;&lt;component&gt;&gt;&lt;br/&gt;Transaction Management&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;Controls loan approval, due dates, return processing, overdue checks, and penalties." style="shape=component;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="820" y="205" width="270" height="145" as="geometry"/>
+        </mxCell>
+        <mxCell id="search" value="&lt;b&gt;&lt;&lt;component&gt;&gt;&lt;br/&gt;Search System&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;Provides keyword, ISBN, author, subject, and availability search operations." style="shape=component;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="820" y="455" width="270" height="135" as="geometry"/>
+        </mxCell>
+        <mxCell id="audit" value="&lt;b&gt;&lt;&lt;component&gt;&gt;&lt;br/&gt;Notification and Audit Log&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;Stores system events and sends reminders for holds, due dates, and overdue items." style="shape=component;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="80" y="470" width="260" height="135" as="geometry"/>
+        </mxCell>
+        <mxCell id="db" value="&lt;b&gt;&lt;&lt;database&gt;&gt;&lt;br/&gt;LMS Data Store&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;Persists accounts, publications, loans, holds, fines, and audit records." style="shape=cylinder3d;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=15;" vertex="1" parent="1">
+          <mxGeometry x="500" y="620" width="250" height="125" as="geometry"/>
+        </mxCell>
+        <mxCell id="iUser" value="IAccountService" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;" vertex="1" parent="1">
+          <mxGeometry x="365" y="135" width="78" height="78" as="geometry"/>
+        </mxCell>
+        <mxCell id="iCatalog" value="ICatalogService" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;" vertex="1" parent="1">
+          <mxGeometry x="365" y="345" width="78" height="78" as="geometry"/>
+        </mxCell>
+        <mxCell id="iLoan" value="ILoanService" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;" vertex="1" parent="1">
+          <mxGeometry x="735" y="238" width="78" height="78" as="geometry"/>
+        </mxCell>
+        <mxCell id="iSearch" value="ISearchService" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;" vertex="1" parent="1">
+          <mxGeometry x="735" y="485" width="78" height="78" as="geometry"/>
+        </mxCell>
+        <mxCell id="iNotify" value="INotificationService" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;" vertex="1" parent="1">
+          <mxGeometry x="345" y="500" width="86" height="86" as="geometry"/>
+        </mxCell>
+        <mxCell id="portal-user" value="requires login/profile" style="endArrow=open;dashed=1;html=1;rounded=0;" edge="1" parent="1" source="portal" target="iUser">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="user-provides" value="provides" style="endArrow=none;html=1;rounded=0;" edge="1" parent="1" source="iUser" target="identity">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="portal-catalog" value="requires catalog operations" style="endArrow=open;dashed=1;html=1;rounded=0;" edge="1" parent="1" source="portal" target="iCatalog">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="catalog-provides" value="provides" style="endArrow=none;html=1;rounded=0;" edge="1" parent="1" source="iCatalog" target="catalog">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="portal-loan" value="requires borrow/return" style="endArrow=open;dashed=1;html=1;rounded=0;" edge="1" parent="1" source="portal" target="iLoan">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="loan-provides" value="provides" style="endArrow=none;html=1;rounded=0;" edge="1" parent="1" source="iLoan" target="loan">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="loan-catalog" value="checks item status" style="endArrow=open;dashed=1;html=1;rounded=0;" edge="1" parent="1" source="loan" target="iCatalog">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="loan-user" value="checks borrow limit" style="endArrow=open;dashed=1;html=1;rounded=0;" edge="1" parent="1" source="loan" target="iUser">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="portal-search" value="requires discovery" style="endArrow=open;dashed=1;html=1;rounded=0;" edge="1" parent="1" source="portal" target="iSearch">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="search-provides" value="provides" style="endArrow=none;html=1;rounded=0;" edge="1" parent="1" source="iSearch" target="search">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="search-catalog" value="reads indexed catalog" style="endArrow=open;dashed=1;html=1;rounded=0;" edge="1" parent="1" source="search" target="iCatalog">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="loan-notify" value="sends reminders" style="endArrow=open;dashed=1;html=1;rounded=0;" edge="1" parent="1" source="loan" target="iNotify">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="notify-provides" value="provides" style="endArrow=none;html=1;rounded=0;" edge="1" parent="1" source="iNotify" target="audit">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="identity-db" value="accounts" style="endArrow=open;html=1;rounded=0;" edge="1" parent="1" source="identity" target="db">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="catalog-db" value="publications" style="endArrow=open;html=1;rounded=0;" edge="1" parent="1" source="catalog" target="db">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="loan-db" value="loans and fines" style="endArrow=open;html=1;rounded=0;" edge="1" parent="1" source="loan" target="db">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="audit-db" value="events and reminders" style="endArrow=open;html=1;rounded=0;" edge="1" parent="1" source="audit" target="db">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

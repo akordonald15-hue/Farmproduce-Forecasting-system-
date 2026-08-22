@@ -1,0 +1,4 @@
+split,rows,start_date,end_date
+test,8,2025-09-15,2026-04-15
+train,35,2022-02-15,2024-12-15
+validation,8,2025-01-15,2025-08-15

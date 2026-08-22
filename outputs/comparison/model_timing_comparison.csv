@@ -1,0 +1,4 @@
+model,training_time_seconds,inference_time_ms_per_test_batch,inference_time_std_ms,inference_repeats
+ARIMA,528.6,107.70454999922853,21.348847140261476,30
+LSTM,282.6,21.145118000276852,11.530337519158186,100
+Informer,162.9,116.09906000085175,91.99769004741528,30

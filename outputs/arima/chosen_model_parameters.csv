@@ -1,0 +1,4 @@
+commodity,target_column,order,seasonal_order,transform,exog_set,exog_columns,validation_MAE,validation_RMSE,validation_MAPE,final_aic,final_bic
+maize,maize_price_ngn,"(1, 1, 0)","(0, 0, 0, 12)",log,none,none,67.83014464137315,97.57309754808331,3.0079199230152223,62.051816647108836,67.19253284722176
+onions,onions_price_ngn,"(0, 1, 0)","(0, 0, 0, 12)",log,calendar,"month_sin, month_cos, rainy_season_indicator, planting_season_indicator, harvest_season_indicator",101.4383628049068,113.35580380716017,28.588156504370904,-15.480177404041278,-3.4851729371111233
+tomatoes,tomatoes_price_ngn,"(1, 0, 1)","(1, 0, 0, 12)",log,calendar,"month_sin, month_cos, rainy_season_indicator, planting_season_indicator, harvest_season_indicator",26.091137297942122,32.27940420811677,9.7014964863461,-32.07011054583472,-18.058136729213167

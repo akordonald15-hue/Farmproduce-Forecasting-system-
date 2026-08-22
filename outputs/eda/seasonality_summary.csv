@@ -1,0 +1,4 @@
+target,seasonal_strength_month_mean_variance_share,highest_avg_month,lowest_avg_month
+maize_price_ngn,0.0224,1,2
+onions_price_ngn,0.052,10,5
+tomatoes_price_ngn,0.0836,7,2

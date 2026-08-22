@@ -1,0 +1,4 @@
+target,valid_candidates,failed_candidates,best_validation_RMSE,best_validation_MAE,best_validation_MAPE
+maize_price_ngn,90,0,97.57309754808331,67.83014464137315,3.0079199230152223
+onions_price_ngn,90,0,113.35580380716017,101.4383628049068,28.588156504370904
+tomatoes_price_ngn,90,0,32.27940420811677,26.091137297942122,9.7014964863461

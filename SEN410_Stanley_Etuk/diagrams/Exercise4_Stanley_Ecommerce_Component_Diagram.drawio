@@ -1,0 +1,91 @@
+<mxfile host="app.diagrams.net">
+  <diagram id="stanley-ecommerce-component" name="Stanley E-commerce Component Diagram">
+    <mxGraphModel dx="1550" dy="950" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1350" pageHeight="900" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        <mxCell id="title" value="Multi-Tiered E-commerce System - Alternative Component Diagram" style="text;html=1;strokeColor=none;fillColor=none;fontSize=23;fontStyle=1" vertex="1" parent="1">
+          <mxGeometry x="310" y="25" width="780" height="40" as="geometry"/>
+        </mxCell>
+        <mxCell id="presentation" value="Presentation Layer" style="swimlane;html=1;startSize=30;fontStyle=1;rounded=0;fillColor=#f7f7f7;" vertex="1" parent="1">
+          <mxGeometry x="70" y="95" width="1210" height="165" as="geometry"/>
+        </mxCell>
+        <mxCell id="business" value="Business Logic Layer" style="swimlane;html=1;startSize=30;fontStyle=1;rounded=0;fillColor=#f7f7f7;" vertex="1" parent="1">
+          <mxGeometry x="70" y="305" width="1210" height="230" as="geometry"/>
+        </mxCell>
+        <mxCell id="data" value="Data Access Layer" style="swimlane;html=1;startSize=30;fontStyle=1;rounded=0;fillColor=#f7f7f7;" vertex="1" parent="1">
+          <mxGeometry x="70" y="585" width="1210" height="175" as="geometry"/>
+        </mxCell>
+        <mxCell id="ui" value="&lt;b&gt;&lt;&lt;component&gt;&gt;&lt;br/&gt;User Interface&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;Displays storefront pages, product filters, cart updates, checkout forms, and customer order history." style="shape=component;whiteSpace=wrap;html=1;" vertex="1" parent="presentation">
+          <mxGeometry x="85" y="52" width="300" height="95" as="geometry"/>
+        </mxCell>
+        <mxCell id="product" value="&lt;b&gt;&lt;&lt;component&gt;&gt;&lt;br/&gt;Product Management&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;Controls catalog data, product availability, product search results, and price updates." style="shape=component;whiteSpace=wrap;html=1;" vertex="1" parent="business">
+          <mxGeometry x="70" y="65" width="275" height="105" as="geometry"/>
+        </mxCell>
+        <mxCell id="order" value="&lt;b&gt;&lt;&lt;component&gt;&gt;&lt;br/&gt;Order Processing&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;Validates cart items, creates orders, calculates totals, confirms inventory, and updates order state." style="shape=component;whiteSpace=wrap;html=1;" vertex="1" parent="business">
+          <mxGeometry x="465" y="65" width="285" height="112" as="geometry"/>
+        </mxCell>
+        <mxCell id="payment" value="&lt;b&gt;&lt;&lt;component&gt;&gt;&lt;br/&gt;Payment Gateway&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;Receives payment requests, authorizes transactions, handles payment response codes, and reports payment status." style="shape=component;whiteSpace=wrap;html=1;" vertex="1" parent="business">
+          <mxGeometry x="865" y="65" width="285" height="112" as="geometry"/>
+        </mxCell>
+        <mxCell id="repo" value="&lt;b&gt;&lt;&lt;component&gt;&gt;&lt;br/&gt;Data Repository&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;Exposes persistence methods for products, carts, orders, customers, and payment records." style="shape=component;whiteSpace=wrap;html=1;" vertex="1" parent="data">
+          <mxGeometry x="300" y="48" width="295" height="98" as="geometry"/>
+        </mxCell>
+        <mxCell id="db" value="&lt;b&gt;&lt;&lt;database&gt;&gt;&lt;br/&gt;Commerce Database&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;Stores inventory, order records, customer accounts, cart sessions, and payment confirmations." style="shape=cylinder3d;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=15;" vertex="1" parent="data">
+          <mxGeometry x="760" y="42" width="275" height="108" as="geometry"/>
+        </mxCell>
+        <mxCell id="iProduct" value="IProductCatalog" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;" vertex="1" parent="1">
+          <mxGeometry x="230" y="270" width="86" height="86" as="geometry"/>
+        </mxCell>
+        <mxCell id="iOrder" value="IOrderService" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;" vertex="1" parent="1">
+          <mxGeometry x="610" y="270" width="86" height="86" as="geometry"/>
+        </mxCell>
+        <mxCell id="iPayment" value="IPaymentPort" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;" vertex="1" parent="1">
+          <mxGeometry x="1005" y="270" width="86" height="86" as="geometry"/>
+        </mxCell>
+        <mxCell id="iData" value="IDataAccess" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;" vertex="1" parent="1">
+          <mxGeometry x="595" y="548" width="86" height="86" as="geometry"/>
+        </mxCell>
+        <mxCell id="ui-product" value="search and view products" style="endArrow=open;dashed=1;html=1;rounded=0;" edge="1" parent="1" source="ui" target="iProduct">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="product-provide" value="provided interface" style="endArrow=none;html=1;rounded=0;" edge="1" parent="1" source="iProduct" target="product">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="ui-order" value="cart and checkout" style="endArrow=open;dashed=1;html=1;rounded=0;" edge="1" parent="1" source="ui" target="iOrder">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="order-provide" value="provided interface" style="endArrow=none;html=1;rounded=0;" edge="1" parent="1" source="iOrder" target="order">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="order-product" value="verifies availability and prices" style="endArrow=open;dashed=1;html=1;rounded=0;" edge="1" parent="1" source="order" target="iProduct">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="order-payment" value="requests authorization" style="endArrow=open;dashed=1;html=1;rounded=0;" edge="1" parent="1" source="order" target="iPayment">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="payment-provide" value="provided interface" style="endArrow=none;html=1;rounded=0;" edge="1" parent="1" source="iPayment" target="payment">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="product-data" value="reads product tables" style="endArrow=open;dashed=1;html=1;rounded=0;" edge="1" parent="1" source="product" target="iData">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="order-data" value="writes orders and cart changes" style="endArrow=open;dashed=1;html=1;rounded=0;" edge="1" parent="1" source="order" target="iData">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="payment-data" value="stores payment confirmation" style="endArrow=open;dashed=1;html=1;rounded=0;" edge="1" parent="1" source="payment" target="iData">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="data-provide" value="provided interface" style="endArrow=none;html=1;rounded=0;" edge="1" parent="1" source="iData" target="repo">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="repo-db" value="CRUD operations" style="endArrow=open;html=1;rounded=0;" edge="1" parent="1" source="repo" target="db">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="note" value="Annotations: The user interface depends only on service contracts. Business components coordinate product, order, and payment rules. The data layer hides database details behind a repository interface." style="shape=note;whiteSpace=wrap;html=1;backgroundOutline=1;darkOpacity=0.05;" vertex="1" parent="1">
+          <mxGeometry x="890" y="782" width="360" height="82" as="geometry"/>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

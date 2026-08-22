@@ -1,0 +1,72 @@
+from django.db import models
+
+
+class Commodity(models.Model):
+    name = models.CharField(max_length=40, unique=True)
+    display_name = models.CharField(max_length=80)
+    unit = models.CharField(max_length=40, default="NGN")
+
+    class Meta:
+        ordering = ["name"]
+
+    def __str__(self):
+        return self.display_name
+
+
+class HistoricalPrice(models.Model):
+    commodity = models.ForeignKey(Commodity, on_delete=models.CASCADE, related_name="prices")
+    date = models.DateField()
+    price = models.FloatField()
+
+    class Meta:
+        unique_together = ("commodity", "date")
+        ordering = ["date", "commodity__name"]
+
+    def __str__(self):
+        return f"{self.commodity.name} {self.date}: {self.price}"
+
+
+class ForecastResult(models.Model):
+    commodity = models.ForeignKey(Commodity, on_delete=models.CASCADE, related_name="forecast_results")
+    model_used = models.CharField(max_length=40, default="ARIMA")
+    horizon = models.PositiveIntegerField()
+    generated_at = models.DateTimeField(auto_now_add=True)
+    forecast_dates = models.JSONField(default=list)
+    predicted_prices = models.JSONField(default=list)
+    mae = models.FloatField(null=True, blank=True)
+    rmse = models.FloatField(null=True, blank=True)
+    mape = models.FloatField(null=True, blank=True)
+
+    class Meta:
+        ordering = ["-generated_at"]
+
+
+class ModelMetric(models.Model):
+    model_name = models.CharField(max_length=40)
+    commodity = models.CharField(max_length=40)
+    mae = models.FloatField()
+    rmse = models.FloatField()
+    mape = models.FloatField()
+    training_time_seconds = models.FloatField(null=True, blank=True)
+    inference_time_ms = models.FloatField(null=True, blank=True)
+
+    class Meta:
+        unique_together = ("model_name", "commodity")
+        ordering = ["model_name", "commodity"]
+
+
+class PredictionHistory(models.Model):
+    commodity = models.ForeignKey(Commodity, on_delete=models.CASCADE, related_name="prediction_history")
+    model_used = models.CharField(max_length=40)
+    horizon = models.PositiveIntegerField()
+    forecast_dates = models.JSONField(default=list)
+    predicted_prices = models.JSONField(default=list)
+    mae = models.FloatField(null=True, blank=True)
+    rmse = models.FloatField(null=True, blank=True)
+    mape = models.FloatField(null=True, blank=True)
+    created_at = models.DateTimeField(auto_now_add=True)
+
+    class Meta:
+        ordering = ["-created_at"]
+
+# Create your models here.
